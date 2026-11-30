@@ -1,0 +1,7 @@
+streamlit>=1.40,<1.50
+pandas
+Pillow
+requests
+opencv-python-headless
+# Only if you run the model locally instead of in Colab:
+# ultralytics
