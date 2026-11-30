@@ -1,0 +1,25 @@
+# 1. Secrets & Environment Variables (CRITICAL)
+.env
+.env.local
+*.pem
+*.key
+
+# 2. Dependencies (Large folders easily reinstalled)
+node_modules/
+venv/
+.venv/
+vendor/
+
+# 3. Build Outputs & Compiled Files
+dist/
+build/
+out/
+*.log
+__pycache__/
+*.pyc
+
+# 4. Operating System & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
